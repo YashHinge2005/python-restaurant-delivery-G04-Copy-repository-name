@@ -1,0 +1,6 @@
+zone,orders,avg_delivery_min,on_time_pct,avg_rating,status
+Nigdi,592,46.4,6.5,3.67,DELAYED
+Chinchwad,556,32.0,69.1,4.24,OK
+Wakad,590,30.4,77.4,4.33,OK
+Akurdi,623,29.3,80.8,4.41,OK
+Pimpri,610,28.4,84.8,4.36,OK

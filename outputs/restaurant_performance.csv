@@ -1,0 +1,11 @@
+restaurant,orders,avg_delivery_min,on_time_pct,avg_rating,status
+South Express,288,47.7,4.3,3.57,DELAYED
+Biryani House,304,45.2,8.7,3.77,DELAYED
+Tandoor Tales,289,34.2,58.4,4.13,WATCH
+Pizza Point,329,32.0,70.6,4.36,OK
+Burger Barn,292,31.8,71.9,4.3,OK
+Dosa Corner,267,29.6,80.6,4.36,OK
+Green Bowl,298,29.0,82.8,4.37,OK
+Spice Garden,332,29.0,82.3,4.35,OK
+Wrap Studio,278,27.6,87.9,4.38,OK
+Sweet Tooth,294,26.3,92.0,4.46,OK
